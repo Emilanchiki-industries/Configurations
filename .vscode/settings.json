@@ -1,0 +1,12 @@
+{
+    "gitCommitMessageEditor.intelliSense.completion.scopes": [
+        {
+            "scope": "configuration",
+            "description": "Configuration itself"
+        },
+        {
+            "scope": "documentation",
+            "description": "Configuration documentation"
+        }
+    ]
+}
