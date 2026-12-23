@@ -137,3 +137,10 @@ To quickly greet people we implemented the following expansions:
 - `.ga`: good afternoon
 - `.ge`: good evening
 - `.gn`: good night
+
+## Example
+
+To get 5 blue hearts do this:
+
+- type `.heart.blue` to get the blue heart itself
+- type `.5x` right after 💙 to duplicate it 5 times
