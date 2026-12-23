@@ -4,4 +4,4 @@ This repository contains my personal configuration files for different applicati
 
 ## Keyboard-related
 
-[LeanType expansions](LeanType/LeanType%20expansions.txt): make text editing be like a programming
+[LeanType expansions](LeanType/README.md): make text editing be like a programming
