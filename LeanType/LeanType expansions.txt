@@ -271,6 +271,60 @@ Year: %year%, Month: %month% (%date:M%), Day: %day% (%date:D%)
 === regex: \.square\.white ===
 ⬜️
 
+=== regex: \.arrow\.left ===
+←
+
+=== regex: \.arrow\.up ===
+↑
+
+=== regex: \.arrow\.right ===
+→
+
+=== regex: \.arrow\.down ===
+↓
+
+=== regex: \.arrow\.filled\.left ===
+⬅️
+
+=== regex: \.arrow\.filled\.up ===
+⬆️
+
+=== regex: \.arrow\.filled\.right ===
+➡️
+
+=== regex: \.arrow\.filled\.down ===
+⬇️
+
+=== regex: ^ *([^ ].*[^ ]) *\.header ===
+# $1
+
+%cursor%
+
+=== regex: ([^ ]+) +([^ ]+)\.url ===
+[$1]($2)
+
+=== regex: ([^ ]+)\.bold ===
+**$1%cursor%**
+
+=== regex: ([^ ]+)\.italic ===
+*$1%cursor%*
+
+=== regex: ^ *([^ ].*[^ ]) *\.bullet ===
+- $1
+
+=== regex: ^ *([^ ].*[^ ]) *\.numbered ===
+1) $1
+
+=== regex: ^ *([^ ].+)\.shell ===
+```sh
+\$ $1%cursor%
+```
+
+=== regex: ^ *([^ ].+)\.text ===
+```text
+$1%cursor%
+```
+
 === regex: \.warning ===
 ⚠️
 
