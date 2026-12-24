@@ -271,6 +271,30 @@ Year: %year%, Month: %month% (%date:M%), Day: %day% (%date:D%)
 === regex: \.square\.white ===
 ⬜️
 
+=== regex: \.arrow\.left ===
+←
+
+=== regex: \.arrow\.up ===
+↑
+
+=== regex: \.arrow\.right ===
+→
+
+=== regex: \.arrow\.down ===
+↓
+
+=== regex: \.arrow\.filled\.left ===
+⬅️
+
+=== regex: \.arrow\.filled\.up ===
+⬆️
+
+=== regex: \.arrow\.filled\.right ===
+➡️
+
+=== regex: \.arrow\.filled\.down ===
+⬇️
+
 === regex: \.warning ===
 ⚠️
 
